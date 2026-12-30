@@ -1,0 +1,6 @@
+# The site is closed: these files stay in the repository but are not served.
+# To open it again, delete this file and add an empty .nojekyll.
+exclude:
+  - index.html
+  - app.html
+  - guitar-chord.apk
