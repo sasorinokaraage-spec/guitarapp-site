@@ -1,6 +1,4 @@
-# The site is closed: these files stay in the repository but are not served.
-# To open it again, delete this file and add an empty .nojekyll.
+# index.html is the guitar app itself; app.html is the same page for old links.
+# The Android file here is an old version, so it stays in the repository but is not served.
 exclude:
-  - index.html
-  - app.html
   - guitar-chord.apk
